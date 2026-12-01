@@ -1026,13 +1026,6 @@ arches:
     name: which
     evr: 2.21-30.el9_6
     sourcerpm: which-2.21-30.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.6/aarch64/baseos/os/Packages/x/xz-5.2.5-8.el9_0.aarch64.rpm
-    repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 235798
-    checksum: sha256:26ac21be6c1e396c7bcbaa9d4786e3275e996d9d78c01f75bbbc6962e6c9bef7
-    name: xz
-    evr: 5.2.5-8.el9_0
-    sourcerpm: xz-5.2.5-8.el9_0.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.6/aarch64/baseos/os/Packages/y/yum-4.14.0-25.el9.noarch.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
     size: 93904
@@ -1082,13 +1075,13 @@ arches:
     name: glibc-locale-source
     evr: 2.34-168.el9_6.25
     sourcerpm: glibc-2.34-168.el9_6.25.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-570.159.1.el9_6.aarch64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-570.161.1.el9_6.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
-    size: 3077269
-    checksum: sha256:742b386b647f3efeb10c7c300487c6404ff72848f3e95456af79c4819c8f9340
+    size: 2985409
+    checksum: sha256:44d268d3449eaab91f4d68653e8f10dca5739b75e8b67fb92d25cb313a7c78d2
     name: kernel-headers
-    evr: 5.14.0-570.159.1.el9_6
-    sourcerpm: kernel-5.14.0-570.159.1.el9_6.src.rpm
+    evr: 5.14.0-570.161.1.el9_6
+    sourcerpm: kernel-5.14.0-570.161.1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/l/libarchive-devel-3.5.3-7.el9_6.2.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
     size: 133165
@@ -1243,6 +1236,20 @@ arches:
     name: vim-filesystem
     evr: 2:8.2.2637-22.el9_6.4
     sourcerpm: vim-8.2.2637-22.el9_6.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/x/xz-5.2.5-8.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-eus-rpms
+    size: 230571
+    checksum: sha256:38fe3e7131c6ef507f5dcd42c1f5f2c0f8dc5443ecafc9f6bd2abc4858457a24
+    name: xz
+    evr: 5.2.5-8.el9_6.1
+    sourcerpm: xz-5.2.5-8.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/x/xz-libs-5.2.5-8.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-eus-rpms
+    size: 91686
+    checksum: sha256:1c30c1bbdcc4d492da75390a92e5f9dbc57e00f9299565034c4f9f81f1839f29
+    name: xz-libs
+    evr: 5.2.5-8.el9_6.1
+    sourcerpm: xz-5.2.5-8.el9_6.1.src.rpm
   source: []
   module_metadata: []
 - arch: x86_64
@@ -2255,13 +2262,6 @@ arches:
     name: which
     evr: 2.21-30.el9_6
     sourcerpm: which-2.21-30.el9_6.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.6/x86_64/baseos/os/Packages/x/xz-5.2.5-8.el9_0.x86_64.rpm
-    repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 235693
-    checksum: sha256:f16d17c26a241400586ddc3d734ce863e3f19d433881ec640a47bedf0dafd07b
-    name: xz
-    evr: 5.2.5-8.el9_0
-    sourcerpm: xz-5.2.5-8.el9_0.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.6/x86_64/baseos/os/Packages/y/yum-4.14.0-25.el9.noarch.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 93904
@@ -2318,13 +2318,13 @@ arches:
     name: glibc-locale-source
     evr: 2.34-168.el9_6.25
     sourcerpm: glibc-2.34-168.el9_6.25.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-570.159.1.el9_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-570.161.1.el9_6.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
-    size: 3116253
-    checksum: sha256:df4be00ec6879f1e5daf055c70f5a86247a74c1f1bd4f50ade9de34ff91592c7
+    size: 3024421
+    checksum: sha256:0f9950198209f750dc8ae9f89904f89efeedfc3169031a34b6f7f989b0c9ba95
     name: kernel-headers
-    evr: 5.14.0-570.159.1.el9_6
-    sourcerpm: kernel-5.14.0-570.159.1.el9_6.src.rpm
+    evr: 5.14.0-570.161.1.el9_6
+    sourcerpm: kernel-5.14.0-570.161.1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/l/libarchive-devel-3.5.3-7.el9_6.2.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
     size: 133204
@@ -2479,5 +2479,19 @@ arches:
     name: vim-filesystem
     evr: 2:8.2.2637-22.el9_6.4
     sourcerpm: vim-8.2.2637-22.el9_6.4.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/x/xz-5.2.5-8.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-eus-rpms
+    size: 230725
+    checksum: sha256:410f0ca40ff30dd4516000df38baaabde8162c5735784bc726ed96203740bf27
+    name: xz
+    evr: 5.2.5-8.el9_6.1
+    sourcerpm: xz-5.2.5-8.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/x/xz-libs-5.2.5-8.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-eus-rpms
+    size: 93618
+    checksum: sha256:c657ac8bccccbd2fb88279fe593cab7828f46843897049fa166030b0c1f23197
+    name: xz-libs
+    evr: 5.2.5-8.el9_6.1
+    sourcerpm: xz-5.2.5-8.el9_6.1.src.rpm
   source: []
   module_metadata: []
