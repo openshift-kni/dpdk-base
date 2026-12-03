@@ -417,13 +417,13 @@ arches:
     name: iproute
     evr: 6.2.0-6.el8_10
     sourcerpm: iproute-6.2.0-6.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/kernel-headers-4.18.0-553.191.1.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/kernel-headers-4.18.0-553.192.1.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 12606768
-    checksum: sha256:973a75c37898a14a7b34c60fad1159b05832ab4286fee6ef477906c4727713d6
+    size: 12608784
+    checksum: sha256:a58bad6e70e814a15903b8cff2b558d96fccf9abb2c7a0ad7b5ae1daac5b072f
     name: kernel-headers
-    evr: 4.18.0-553.191.1.el8_10
-    sourcerpm: kernel-4.18.0-553.191.1.el8_10.src.rpm
+    evr: 4.18.0-553.192.1.el8_10
+    sourcerpm: kernel-4.18.0-553.192.1.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/kmod-25-20.el8.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 129356
