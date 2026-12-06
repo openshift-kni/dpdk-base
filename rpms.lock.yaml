@@ -1075,13 +1075,13 @@ arches:
     name: glibc-locale-source
     evr: 2.34-168.el9_6.25
     sourcerpm: glibc-2.34-168.el9_6.25.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-570.161.1.el9_6.aarch64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-570.162.1.el9_6.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
-    size: 2985409
-    checksum: sha256:44d268d3449eaab91f4d68653e8f10dca5739b75e8b67fb92d25cb313a7c78d2
+    size: 2930105
+    checksum: sha256:1f235f530ee8270f2ee041f073f5ab23d69916db87922a6280c18077fb8b7fa0
     name: kernel-headers
-    evr: 5.14.0-570.161.1.el9_6
-    sourcerpm: kernel-5.14.0-570.161.1.el9_6.src.rpm
+    evr: 5.14.0-570.162.1.el9_6
+    sourcerpm: kernel-5.14.0-570.162.1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/l/libarchive-devel-3.5.3-7.el9_6.2.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
     size: 133165
@@ -2318,13 +2318,13 @@ arches:
     name: glibc-locale-source
     evr: 2.34-168.el9_6.25
     sourcerpm: glibc-2.34-168.el9_6.25.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-570.161.1.el9_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-570.162.1.el9_6.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
-    size: 3024421
-    checksum: sha256:0f9950198209f750dc8ae9f89904f89efeedfc3169031a34b6f7f989b0c9ba95
+    size: 2969089
+    checksum: sha256:f2d1e1c6fcfb450672ef9bbfb6a72be4b786174e348147595aa7dcf2dd5af84a
     name: kernel-headers
-    evr: 5.14.0-570.161.1.el9_6
-    sourcerpm: kernel-5.14.0-570.161.1.el9_6.src.rpm
+    evr: 5.14.0-570.162.1.el9_6
+    sourcerpm: kernel-5.14.0-570.162.1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/l/libarchive-devel-3.5.3-7.el9_6.2.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
     size: 133204
