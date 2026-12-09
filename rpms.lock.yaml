@@ -354,27 +354,55 @@ arches:
     name: gettext-libs
     evr: 0.19.8.1-17.el8
     sourcerpm: gettext-0.19.8.1-17.el8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-devel-2.28-251.el8_10.53.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-2.28-251.el8_10.55.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 90108
-    checksum: sha256:ddcf190ba76d39d6b62c71f277cc9459f098da30e3b38ad870b193217534b032
+    size: 2336764
+    checksum: sha256:834c79ee10e568271f0468f2e035a7f232cc6a414d84dc6c42b392ddd66f2342
+    name: glibc
+    evr: 2.28-251.el8_10.55
+    sourcerpm: glibc-2.28-251.el8_10.55.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-common-2.28-251.el8_10.55.x86_64.rpm
+    repoid: rhel-8-for-x86_64-baseos-rpms
+    size: 1055336
+    checksum: sha256:c29cb970fc512240e9997d927efa7befa01dfa47bbfb09c07c1db1d72238d1bb
+    name: glibc-common
+    evr: 2.28-251.el8_10.55
+    sourcerpm: glibc-2.28-251.el8_10.55.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-devel-2.28-251.el8_10.55.x86_64.rpm
+    repoid: rhel-8-for-x86_64-baseos-rpms
+    size: 90452
+    checksum: sha256:3a6ad1ddcabdd3a17033ca9960d6fcab51e1e61867f20ad651c9f516b3652cad
     name: glibc-devel
-    evr: 2.28-251.el8_10.53
-    sourcerpm: glibc-2.28-251.el8_10.53.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-headers-2.28-251.el8_10.53.x86_64.rpm
+    evr: 2.28-251.el8_10.55
+    sourcerpm: glibc-2.28-251.el8_10.55.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-headers-2.28-251.el8_10.55.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 509664
-    checksum: sha256:0ad54918ffcf2bdd7c07c589a066f9a90fcbf10b02d7de86ae07effb06728229
+    size: 510036
+    checksum: sha256:46c1e9265ba309e1e2825db0b839201169d8df47c7b3ff42f044e3716b55379d
     name: glibc-headers
-    evr: 2.28-251.el8_10.53
-    sourcerpm: glibc-2.28-251.el8_10.53.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-locale-source-2.28-251.el8_10.53.x86_64.rpm
+    evr: 2.28-251.el8_10.55
+    sourcerpm: glibc-2.28-251.el8_10.55.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-langpack-en-2.28-251.el8_10.55.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 4422476
-    checksum: sha256:1ffc94f1182afebdeb4ca98eaab4b9f2703891dce858ce07fca5c42404ad7377
+    size: 856696
+    checksum: sha256:1478f95bb8ce4d743d8bc25a813eab2f0de1ace3bd48da14f0b412ae2d8ef732
+    name: glibc-langpack-en
+    evr: 2.28-251.el8_10.55
+    sourcerpm: glibc-2.28-251.el8_10.55.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-locale-source-2.28-251.el8_10.55.x86_64.rpm
+    repoid: rhel-8-for-x86_64-baseos-rpms
+    size: 4422880
+    checksum: sha256:bd4db947879136edf20a0f357dd72cad69560e85363d60e25c3bb3ff936677ad
     name: glibc-locale-source
-    evr: 2.28-251.el8_10.53
-    sourcerpm: glibc-2.28-251.el8_10.53.src.rpm
+    evr: 2.28-251.el8_10.55
+    sourcerpm: glibc-2.28-251.el8_10.55.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/glibc-minimal-langpack-2.28-251.el8_10.55.x86_64.rpm
+    repoid: rhel-8-for-x86_64-baseos-rpms
+    size: 76916
+    checksum: sha256:1e984530c27f30dfdba0568942c93ed88e78ae2ddb231d160bbddcd8c6813674
+    name: glibc-minimal-langpack
+    evr: 2.28-251.el8_10.55
+    sourcerpm: glibc-2.28-251.el8_10.55.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/g/groff-base-1.22.3-18.el8.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 1069536
@@ -1182,7 +1210,7 @@ arches:
     sourcerpm: libarchive-3.3.3-7.el8_10.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/repodata/4973eae4d644b6aa717900d7963db2efa866c8564f5391fa8a357bc94db33abc-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/repodata/9a625af0c3bad48ea8044c00281a0bf2725bff379d3bb7b46a0561c91533b5f5-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 903243
-    checksum: sha256:4973eae4d644b6aa717900d7963db2efa866c8564f5391fa8a357bc94db33abc
+    size: 908206
+    checksum: sha256:9a625af0c3bad48ea8044c00281a0bf2725bff379d3bb7b46a0561c91533b5f5
