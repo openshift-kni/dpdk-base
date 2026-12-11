@@ -4,13 +4,13 @@ lockfileVendor: redhat
 arches:
 - arch: x86_64
   packages:
-  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/appstream/os/Packages/c/cpp-8.5.0-10.4.el8_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/appstream/os/Packages/c/cpp-8.5.0-10.4.el8_6.1.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-aus-rpms
-    size: 10933024
-    checksum: sha256:268d07f4335e5fb4e5ff49cb2d6daaf735e2c750752962bdfff345a6a34a510a
+    size: 10941064
+    checksum: sha256:f9b91d9b655830dddaac5a3ec32c8393228056a1d52e0d8631ce3b6a0dde9088
     name: cpp
-    evr: 8.5.0-10.4.el8_6
-    sourcerpm: gcc-8.5.0-10.4.el8_6.src.rpm
+    evr: 8.5.0-10.4.el8_6.1
+    sourcerpm: gcc-8.5.0-10.4.el8_6.1.src.rpm
   - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/appstream/os/Packages/d/dpdk-21.11-3.el8_6.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-aus-rpms
     size: 4026252
@@ -32,13 +32,13 @@ arches:
     name: dpdk-tools
     evr: 21.11-3.el8_6
     sourcerpm: dpdk-21.11-3.el8_6.src.rpm
-  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/appstream/os/Packages/g/gcc-8.5.0-10.4.el8_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/appstream/os/Packages/g/gcc-8.5.0-10.4.el8_6.1.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-aus-rpms
-    size: 24584636
-    checksum: sha256:7d1c902eeb0b8ddecec93679ab1d041aa48976ca63afc421b30d768b67522c35
+    size: 24591860
+    checksum: sha256:f1a1e896f3aa882d5faa24f423234279e7cab1a2e6c6cb7ab7865ad2dd339367
     name: gcc
-    evr: 8.5.0-10.4.el8_6
-    sourcerpm: gcc-8.5.0-10.4.el8_6.src.rpm
+    evr: 8.5.0-10.4.el8_6.1
+    sourcerpm: gcc-8.5.0-10.4.el8_6.1.src.rpm
   - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/appstream/os/Packages/g/git-2.31.8-3.el8_6.1.x86_64.rpm
     repoid: rhel-8-for-x86_64-appstream-aus-rpms
     size: 166308
@@ -319,13 +319,20 @@ arches:
     name: libedit
     evr: 3.1-23.20170329cvs.el8
     sourcerpm: libedit-3.1-23.20170329cvs.el8.src.rpm
-  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/baseos/os/Packages/l/libgomp-8.5.0-10.4.el8_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/baseos/os/Packages/l/libgcc-8.5.0-10.4.el8_6.1.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-aus-rpms
-    size: 212004
-    checksum: sha256:98096ddf6b8af45d079534e9a4b847e1eb36eb3adb9bb4a04b9c98487becbed3
+    size: 81580
+    checksum: sha256:c67a407accf002de7f622dd9dc191feccc566407f7bbcdb6eb272eb4a7f78129
+    name: libgcc
+    evr: 8.5.0-10.4.el8_6.1
+    sourcerpm: gcc-8.5.0-10.4.el8_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/baseos/os/Packages/l/libgomp-8.5.0-10.4.el8_6.1.x86_64.rpm
+    repoid: rhel-8-for-x86_64-baseos-aus-rpms
+    size: 211072
+    checksum: sha256:070a11e2e293dabfe9787e27bd9ee8d22a3add050bdffcf937978c1f4a357816
     name: libgomp
-    evr: 8.5.0-10.4.el8_6
-    sourcerpm: gcc-8.5.0-10.4.el8_6.src.rpm
+    evr: 8.5.0-10.4.el8_6.1
+    sourcerpm: gcc-8.5.0-10.4.el8_6.1.src.rpm
   - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/baseos/os/Packages/l/libibumad-37.2-1.el8_6.1.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-aus-rpms
     size: 34220
@@ -762,7 +769,7 @@ arches:
     sourcerpm: xz-5.2.4-4.el8_6.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/appstream/os/repodata/4799e12f71a332b206ae96208f989519534ae87db42d716e4d5cffcd2cd07f68-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/appstream/os/repodata/9d4330f7cc105999f687c260a7fe94e84affac8e0f5805958e8712a85f06f16e-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-aus-rpms
-    size: 594947
-    checksum: sha256:4799e12f71a332b206ae96208f989519534ae87db42d716e4d5cffcd2cd07f68
+    size: 595897
+    checksum: sha256:9d4330f7cc105999f687c260a7fe94e84affac8e0f5805958e8712a85f06f16e
