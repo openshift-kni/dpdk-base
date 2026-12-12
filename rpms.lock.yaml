@@ -417,13 +417,13 @@ arches:
     name: iproute
     evr: 6.2.0-6.el8_10
     sourcerpm: iproute-6.2.0-6.el8_10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/kernel-headers-4.18.0-553.193.1.el8_10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/kernel-headers-4.18.0-553.197.1.el8_10.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
-    size: 12609092
-    checksum: sha256:7d4d9144e2051859760d24c2bb3e34cd6a70819d7ca188d0045645b867aff143
+    size: 12621984
+    checksum: sha256:777960bcde39dca6bbbcd11e92b404b470e8c8455e9b5e9278e0ab2521c9a14d
     name: kernel-headers
-    evr: 4.18.0-553.193.1.el8_10
-    sourcerpm: kernel-4.18.0-553.193.1.el8_10.src.rpm
+    evr: 4.18.0-553.197.1.el8_10
+    sourcerpm: kernel-4.18.0-553.197.1.el8_10.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/baseos/os/Packages/k/kmod-25-20.el8.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-rpms
     size: 129356
@@ -1182,7 +1182,7 @@ arches:
     sourcerpm: libarchive-3.3.3-7.el8_10.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/repodata/4b46082837065b2940cf29602696e1fd0d0cd0ae72f546e45d04e44ef43cbf4c-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel8/8/x86_64/appstream/os/repodata/4f1f338171e496281639a79b7ee24b6efd7ccbd6945e3126b14e20cd529a8f8c-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-rpms
-    size: 908206
-    checksum: sha256:4b46082837065b2940cf29602696e1fd0d0cd0ae72f546e45d04e44ef43cbf4c
+    size: 908372
+    checksum: sha256:4f1f338171e496281639a79b7ee24b6efd7ccbd6945e3126b14e20cd529a8f8c
