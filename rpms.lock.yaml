@@ -32,41 +32,41 @@ arches:
     name: gcc
     evr: 11.5.0-17.el9_9
     sourcerpm: gcc-11.5.0-17.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/git-2.52.0-1.el9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/git-2.52.1-1.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 46043
-    checksum: sha256:f4d886f18118389689f2c1f5a4940ae5a2f3c9e280197cc96b612f341e07986a
+    size: 46031
+    checksum: sha256:b07f3b6cf617fddf45cfdcd5a4cf35ff13df1b85386e981f728b0c0edbba3e4e
     name: git
-    evr: 2.52.0-1.el9
-    sourcerpm: git-2.52.0-1.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/git-core-2.52.0-1.el9.aarch64.rpm
+    evr: 2.52.1-1.el9_9
+    sourcerpm: git-2.52.1-1.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/git-core-2.52.1-1.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 5392428
-    checksum: sha256:7082917982981bf611c089e7d9d53b63e969af61a37cfd65b5c4081d5b260a1c
+    size: 5393944
+    checksum: sha256:001a5cbe3fbf79d4a1f408c827a42d29d9b5124062bd3b0d3aa1acc70fc2e4a3
     name: git-core
-    evr: 2.52.0-1.el9
-    sourcerpm: git-2.52.0-1.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/git-core-doc-2.52.0-1.el9.noarch.rpm
+    evr: 2.52.1-1.el9_9
+    sourcerpm: git-2.52.1-1.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/git-core-doc-2.52.1-1.el9_9.noarch.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 3300095
-    checksum: sha256:cf375cd9a48d244df37bb0c9ff58aa3c6f3d21d7446cc0cf902c9659fecf8343
+    size: 3303063
+    checksum: sha256:1a743a99587b5a978c9371331789ec1d538a7f24c22c2b21d14414681768affe
     name: git-core-doc
-    evr: 2.52.0-1.el9
-    sourcerpm: git-2.52.0-1.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.aarch64.rpm
+    evr: 2.52.1-1.el9_9
+    sourcerpm: git-2.52.1-1.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 577620
-    checksum: sha256:e684296d9e6c0bf576fea9c8b69fffeb8633a3e174b806582f7e070deb0ad889
+    size: 576893
+    checksum: sha256:3f8abeec1d485d3a75af600c94b8b5c08e925303d3912edfff4acb1f10774032
     name: glibc-devel
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/glibc-locale-source-2.34-290.el9_9.aarch64.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/g/glibc-locale-source-2.34-290.el9_9.2.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 4368093
-    checksum: sha256:b76f305d803e97e552c6c7c6079f28917bcab45c13506f2ffb34e975d8ab2a72
+    size: 4367407
+    checksum: sha256:c942400dabee31a54c6fab734f788f2709115cd6275c81609f00d669d09fbddc
     name: glibc-locale-source
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/i/infiniband-diags-61.0-3.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
     size: 347924
@@ -74,13 +74,13 @@ arches:
     name: infiniband-diags
     evr: 61.0-3.el9
     sourcerpm: rdma-core-61.0-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-741.24.1.el9_9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-741.35.1.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 2737597
-    checksum: sha256:35f606314a37ee00302bc02a7cb82606c296d2e030853973d61b11f01e038e88
+    size: 2808493
+    checksum: sha256:6413a328795a0b62a88f9b9740d28b0020fd6fbc93472f803d9506f2c6725491
     name: kernel-headers
-    evr: 5.14.0-741.24.1.el9_9
-    sourcerpm: kernel-5.14.0-741.24.1.el9_9.src.rpm
+    evr: 5.14.0-741.35.1.el9_9
+    sourcerpm: kernel-5.14.0-741.35.1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/l/libasan-11.5.0-17.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
     size: 411765
@@ -249,13 +249,13 @@ arches:
     name: perl-Getopt-Std
     evr: 1.12-484.el9_8
     sourcerpm: perl-5.32.1-484.el9_8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/p/perl-Git-2.52.0-1.el9.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/p/perl-Git-2.52.1-1.el9_9.noarch.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 44211
-    checksum: sha256:3c57cee7cf3de7a79bef821448b01f48473d2fb9367509f57912a2f1ae7c3009
+    size: 44177
+    checksum: sha256:ebcb6c485673dc5ccbed0a5d5848f4bded673ecdb73c76adba64886ec1b7657b
     name: perl-Git
-    evr: 2.52.0-1.el9
-    sourcerpm: git-2.52.0-1.el9.src.rpm
+    evr: 2.52.1-1.el9_9
+    sourcerpm: git-2.52.1-1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/p/perl-HTTP-Tiny-0.076-462.el9.noarch.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
     size: 58720
@@ -550,13 +550,13 @@ arches:
     name: perl-vars
     evr: 1.05-484.el9_8
     sourcerpm: perl-5.32.1-484.el9_8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/p/python-unversioned-command-3.9.25-16.el9_9.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/p/python-unversioned-command-3.9.25-17.el9_9.1.noarch.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 13937
-    checksum: sha256:6830123da868e2da4e174d25f3e50c2cb39631bff63ffa72a892025e58435c17
+    size: 14338
+    checksum: sha256:1145e294be964b2508ebde41d6fb81648fa3d02735abb9928bc2b67b0a5f6183
     name: python-unversioned-command
-    evr: 3.9.25-16.el9_9
-    sourcerpm: python3.9-3.9.25-16.el9_9.src.rpm
+    evr: 3.9.25-17.el9_9.1
+    sourcerpm: python3.9-3.9.25-17.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/r/rdma-core-devel-61.0-3.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
     size: 509385
@@ -564,13 +564,6 @@ arches:
     name: rdma-core-devel
     evr: 61.0-3.el9
     sourcerpm: rdma-core-61.0-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/r/rpm-plugin-systemd-inhibit-4.16.1.3-43.el9_9.aarch64.rpm
-    repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 20601
-    checksum: sha256:8f527e0d57119e0ffa67156df0b0f6bdbc0fc0181c938eea2e50506142d7a9cb
-    name: rpm-plugin-systemd-inhibit
-    evr: 4.16.1.3-43.el9_9
-    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/s/scl-utils-2.0.3-4.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
     size: 42050
@@ -711,6 +704,34 @@ arches:
     name: gettext-libs
     evr: 0.21-8.el9
     sourcerpm: gettext-0.21-8.el9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/glibc-2.34-290.el9_9.2.aarch64.rpm
+    repoid: ubi-9-for-aarch64-baseos-rpms
+    size: 1814712
+    checksum: sha256:405f69a242ac4e9c6c4fa9e4b20247262c7743da46034e9563ad1838d9021dc7
+    name: glibc
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/glibc-common-2.34-290.el9_9.2.aarch64.rpm
+    repoid: ubi-9-for-aarch64-baseos-rpms
+    size: 312197
+    checksum: sha256:87f7e8500b51823fcadab80d8d5dd4e85f2a9feb146e610e3d9f3cdfcc2df8a7
+    name: glibc-common
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/glibc-langpack-en-2.34-290.el9_9.2.aarch64.rpm
+    repoid: ubi-9-for-aarch64-baseos-rpms
+    size: 683876
+    checksum: sha256:e08034de5640c62ed1fdd36f3dd62ced1511cb141057863780c69f9a26a5007e
+    name: glibc-langpack-en
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/glibc-minimal-langpack-2.34-290.el9_9.2.aarch64.rpm
+    repoid: ubi-9-for-aarch64-baseos-rpms
+    size: 30401
+    checksum: sha256:aefc5356f338811a3aca7138d505982361de9fd607eeab8db9664376fd31cc7a
+    name: glibc-minimal-langpack
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/groff-base-1.22.4-10.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 1088949
@@ -942,27 +963,20 @@ arches:
     name: numactl-libs
     evr: 2.0.19-3.el9
     sourcerpm: numactl-2.0.19-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/o/openssh-9.9p1-16.el9_9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/o/openssh-9.9p1-17.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 433734
-    checksum: sha256:f0ce7a2ccbc833c39a7429663cfe15a347e8e5714ac6c8337e832a6adc84ab92
+    size: 434271
+    checksum: sha256:440e96328d4295692c0b8110d67a262a5b97f3b347924c79c7eda546604d21b6
     name: openssh
-    evr: 9.9p1-16.el9_9
-    sourcerpm: openssh-9.9p1-16.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/o/openssh-clients-9.9p1-16.el9_9.aarch64.rpm
+    evr: 9.9p1-17.el9_9
+    sourcerpm: openssh-9.9p1-17.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/o/openssh-clients-9.9p1-17.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 771747
-    checksum: sha256:45f4e5862ebf2b38f44bfd32e02608424265f4d7192018cde86f06f3ba120943
+    size: 772797
+    checksum: sha256:f49427befb7b89ae89e3920c9e9c3eef7de523375e70b3b016d396a8bdba9253
     name: openssh-clients
-    evr: 9.9p1-16.el9_9
-    sourcerpm: openssh-9.9p1-16.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/o/openssl-3.5.9-1.el9_9.aarch64.rpm
-    repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 1551155
-    checksum: sha256:fb85c1ec1de5fcc460108a6e40b8f5485bff1f32e295e4e72e0a52b0a2844f71
-    name: openssl
-    evr: 1:3.5.9-1.el9_9
-    sourcerpm: openssl-3.5.9-1.el9_9.src.rpm
+    evr: 9.9p1-17.el9_9
+    sourcerpm: openssh-9.9p1-17.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/p/pam-1.5.1-29.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 643121
@@ -1019,13 +1033,13 @@ arches:
     name: psmisc
     evr: 23.4-3.el9
     sourcerpm: psmisc-23.4-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/p/python3-3.9.25-16.el9_9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/p/python3-3.9.25-17.el9_9.1.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 31279
-    checksum: sha256:8380dbaebac08b7fea24a473600962ff985b0d020aded4fc6c64cd497481e06f
+    size: 31686
+    checksum: sha256:54936f69c9147d6b093acda0282b0ed2ffef9dba4ca579cbe5f27c9501950082
     name: python3
-    evr: 3.9.25-16.el9_9
-    sourcerpm: python3.9-3.9.25-16.el9_9.src.rpm
+    evr: 3.9.25-17.el9_9.1
+    sourcerpm: python3.9-3.9.25-17.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/p/python3-dnf-4.14.0-37.el9.noarch.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 487120
@@ -1061,13 +1075,13 @@ arches:
     name: python3-libdnf
     evr: 0.69.0-20.el9
     sourcerpm: libdnf-0.69.0-20.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/p/python3-libs-3.9.25-16.el9_9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/p/python3-libs-3.9.25-17.el9_9.1.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 8474514
-    checksum: sha256:e4cab3ea79e1f710b1442da1350c395574aa1d4113a44136f33ceb1a1996cf96
+    size: 8473724
+    checksum: sha256:32f1d98be79ececccb2f9cbf1b7d3e141bf14ab7f4b4a0e1b789ce37f0470488
     name: python3-libs
-    evr: 3.9.25-16.el9_9
-    sourcerpm: python3.9-3.9.25-16.el9_9.src.rpm
+    evr: 3.9.25-17.el9_9.1
+    sourcerpm: python3.9-3.9.25-17.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/p/python3-pip-wheel-21.3.1-2.el9_8.noarch.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 1198443
@@ -1075,13 +1089,6 @@ arches:
     name: python3-pip-wheel
     evr: 21.3.1-2.el9_8
     sourcerpm: python-pip-21.3.1-2.el9_8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/p/python3-rpm-4.16.1.3-43.el9_9.aarch64.rpm
-    repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 70646
-    checksum: sha256:6ed2c62be9c5306c672333b319ec135b98449f33c1b3b763ed078c1822db3445
-    name: python3-rpm
-    evr: 4.16.1.3-43.el9_9
-    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/p/python3-setuptools-wheel-53.0.0-15.el9.noarch.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 479203
@@ -1089,27 +1096,13 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/r/rpm-build-libs-4.16.1.3-43.el9_9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/r/rsync-3.2.7-4.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 92101
-    checksum: sha256:a7be68c89c85834f3e3402113c880b692284e10e261cfe28b4d1a96dadcb1cc2
-    name: rpm-build-libs
-    evr: 4.16.1.3-43.el9_9
-    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/r/rpm-sign-libs-4.16.1.3-43.el9_9.aarch64.rpm
-    repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 24398
-    checksum: sha256:986f2d2ab8ad2c272adcc92aad6147607a61947d91a593fbd92d7286be04b0b5
-    name: rpm-sign-libs
-    evr: 4.16.1.3-43.el9_9
-    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/r/rsync-3.2.7-1.el9_8.aarch64.rpm
-    repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 466719
-    checksum: sha256:77ba6761d7316c4842a350af8bb3da69941634f9253bcbbfeaa7f79237b78261
+    size: 469934
+    checksum: sha256:7f644bf8657ba515bc46e768108fd1fbbc998d183283068e89b3ea8567765b02
     name: rsync
-    evr: 3.2.7-1.el9_8
-    sourcerpm: rsync-3.2.7-1.el9_8.src.rpm
+    evr: 3.2.7-4.el9_9
+    sourcerpm: rsync-3.2.7-4.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/s/systemd-252-79.el9_9.1.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 4147496
@@ -1229,6 +1222,27 @@ arches:
     name: libarchive-devel
     evr: 3.5.3-11.el9_8
     sourcerpm: libarchive-3.5.3-11.el9_8.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/appstream/os/Packages/r/rpm-plugin-systemd-inhibit-4.16.1.3-43.el9_9.aarch64.rpm
+    repoid: rhel-9-for-aarch64-appstream-rpms
+    size: 20601
+    checksum: sha256:8f527e0d57119e0ffa67156df0b0f6bdbc0fc0181c938eea2e50506142d7a9cb
+    name: rpm-plugin-systemd-inhibit
+    evr: 4.16.1.3-43.el9_9
+    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/o/openssl-3.5.9-1.el9_9.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-rpms
+    size: 1551155
+    checksum: sha256:fb85c1ec1de5fcc460108a6e40b8f5485bff1f32e295e4e72e0a52b0a2844f71
+    name: openssl
+    evr: 1:3.5.9-1.el9_9
+    sourcerpm: openssl-3.5.9-1.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/p/python3-rpm-4.16.1.3-43.el9_9.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-rpms
+    size: 70646
+    checksum: sha256:6ed2c62be9c5306c672333b319ec135b98449f33c1b3b763ed078c1822db3445
+    name: python3-rpm
+    evr: 4.16.1.3-43.el9_9
+    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/r/rdma-core-61.0-3.el9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
     size: 79438
@@ -1236,6 +1250,20 @@ arches:
     name: rdma-core
     evr: 61.0-3.el9
     sourcerpm: rdma-core-61.0-3.el9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/r/rpm-build-libs-4.16.1.3-43.el9_9.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-rpms
+    size: 92101
+    checksum: sha256:a7be68c89c85834f3e3402113c880b692284e10e261cfe28b4d1a96dadcb1cc2
+    name: rpm-build-libs
+    evr: 4.16.1.3-43.el9_9
+    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/aarch64/baseos/os/Packages/r/rpm-sign-libs-4.16.1.3-43.el9_9.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-rpms
+    size: 24398
+    checksum: sha256:986f2d2ab8ad2c272adcc92aad6147607a61947d91a593fbd92d7286be04b0b5
+    name: rpm-sign-libs
+    evr: 4.16.1.3-43.el9_9
+    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
   source: []
   module_metadata: []
 - arch: x86_64
@@ -1268,48 +1296,48 @@ arches:
     name: gcc
     evr: 11.5.0-17.el9_9
     sourcerpm: gcc-11.5.0-17.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/git-2.52.0-1.el9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/git-2.52.1-1.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 46071
-    checksum: sha256:be1c2f855001bf01cb5c5b0ff59d8943ddc4c4eedbbbddd68474d2aa6e11395c
+    size: 46076
+    checksum: sha256:e1940c61b344e07eb358d001553551d91f6ac97b1c07fed8f0d3ab3b5d93e42e
     name: git
-    evr: 2.52.0-1.el9
-    sourcerpm: git-2.52.0-1.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/git-core-2.52.0-1.el9.x86_64.rpm
+    evr: 2.52.1-1.el9_9
+    sourcerpm: git-2.52.1-1.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/git-core-2.52.1-1.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 5293286
-    checksum: sha256:6264aa556d583604f34def3674f5830a70cfee0aac283719e4df295db38acb53
+    size: 5296855
+    checksum: sha256:6ba3fae1010b62fd3f59bbc143dc9eac4b42a000747419090222c793bb71489f
     name: git-core
-    evr: 2.52.0-1.el9
-    sourcerpm: git-2.52.0-1.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/git-core-doc-2.52.0-1.el9.noarch.rpm
+    evr: 2.52.1-1.el9_9
+    sourcerpm: git-2.52.1-1.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/git-core-doc-2.52.1-1.el9_9.noarch.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 3300095
-    checksum: sha256:cf375cd9a48d244df37bb0c9ff58aa3c6f3d21d7446cc0cf902c9659fecf8343
+    size: 3303063
+    checksum: sha256:1a743a99587b5a978c9371331789ec1d538a7f24c22c2b21d14414681768affe
     name: git-core-doc
-    evr: 2.52.0-1.el9
-    sourcerpm: git-2.52.0-1.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.x86_64.rpm
+    evr: 2.52.1-1.el9_9
+    sourcerpm: git-2.52.1-1.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 47017
-    checksum: sha256:0a709e953cf9f7558e879e0b0094311c221b7a5f65c91474ed80dc5879442457
+    size: 46266
+    checksum: sha256:96240bba149cd8be734f7378393b448cf08bc460b2f3a78818f6b2644103f73e
     name: glibc-devel
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.x86_64.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.2.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 567423
-    checksum: sha256:40589cc57b4a60d2eb35215b90b0e9466cbaf0b9d00f8474c7d6c0e267a84d77
+    size: 566703
+    checksum: sha256:1c3412d29073e83aae029c23bee09a27c24bc5166b2d6f68019ccc3a5e0471b8
     name: glibc-headers
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/glibc-locale-source-2.34-290.el9_9.x86_64.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/g/glibc-locale-source-2.34-290.el9_9.2.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 4368239
-    checksum: sha256:98b252eea0b6daef9953aae5b846f2fe98f1f7552c852874b7e433765f6cf6d6
+    size: 4367249
+    checksum: sha256:2dccff1931e6ef8d18a262e4216cf01596518cb986a77cb3ee3f80989d0b124c
     name: glibc-locale-source
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/i/infiniband-diags-61.0-3.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
     size: 351020
@@ -1317,13 +1345,13 @@ arches:
     name: infiniband-diags
     evr: 61.0-3.el9
     sourcerpm: rdma-core-61.0-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.24.1.el9_9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.35.1.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 2776853
-    checksum: sha256:fa32ef8311cd60127da5f4b38f15b30d51f2f50c146124b9e1b6ab7028ea39d6
+    size: 2847785
+    checksum: sha256:91f842c4e22b497c0cde433fb5057c07d369370df68a3c4d180abc082612a78c
     name: kernel-headers
-    evr: 5.14.0-741.24.1.el9_9
-    sourcerpm: kernel-5.14.0-741.24.1.el9_9.src.rpm
+    evr: 5.14.0-741.35.1.el9_9
+    sourcerpm: kernel-5.14.0-741.35.1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/l/libmpc-1.2.1-4.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
     size: 66075
@@ -1485,13 +1513,13 @@ arches:
     name: perl-Getopt-Std
     evr: 1.12-484.el9_8
     sourcerpm: perl-5.32.1-484.el9_8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/p/perl-Git-2.52.0-1.el9.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/p/perl-Git-2.52.1-1.el9_9.noarch.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 44211
-    checksum: sha256:3c57cee7cf3de7a79bef821448b01f48473d2fb9367509f57912a2f1ae7c3009
+    size: 44177
+    checksum: sha256:ebcb6c485673dc5ccbed0a5d5848f4bded673ecdb73c76adba64886ec1b7657b
     name: perl-Git
-    evr: 2.52.0-1.el9
-    sourcerpm: git-2.52.0-1.el9.src.rpm
+    evr: 2.52.1-1.el9_9
+    sourcerpm: git-2.52.1-1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/p/perl-HTTP-Tiny-0.076-462.el9.noarch.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
     size: 58720
@@ -1786,13 +1814,13 @@ arches:
     name: perl-vars
     evr: 1.05-484.el9_8
     sourcerpm: perl-5.32.1-484.el9_8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/p/python-unversioned-command-3.9.25-16.el9_9.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/p/python-unversioned-command-3.9.25-17.el9_9.1.noarch.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 13937
-    checksum: sha256:6830123da868e2da4e174d25f3e50c2cb39631bff63ffa72a892025e58435c17
+    size: 14338
+    checksum: sha256:1145e294be964b2508ebde41d6fb81648fa3d02735abb9928bc2b67b0a5f6183
     name: python-unversioned-command
-    evr: 3.9.25-16.el9_9
-    sourcerpm: python3.9-3.9.25-16.el9_9.src.rpm
+    evr: 3.9.25-17.el9_9.1
+    sourcerpm: python3.9-3.9.25-17.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/r/rdma-core-devel-61.0-3.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
     size: 509364
@@ -1800,13 +1828,6 @@ arches:
     name: rdma-core-devel
     evr: 61.0-3.el9
     sourcerpm: rdma-core-61.0-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/r/rpm-plugin-systemd-inhibit-4.16.1.3-43.el9_9.x86_64.rpm
-    repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 20693
-    checksum: sha256:8ae53be072b1e1ff5f13460333f99087fedb80a0adf20a6b84e52d0b06bcbfe7
-    name: rpm-plugin-systemd-inhibit
-    evr: 4.16.1.3-43.el9_9
-    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/s/scl-utils-2.0.3-4.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
     size: 42223
@@ -1947,6 +1968,34 @@ arches:
     name: gettext-libs
     evr: 0.21-8.el9
     sourcerpm: gettext-0.21-8.el9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/glibc-2.34-290.el9_9.2.x86_64.rpm
+    repoid: ubi-9-for-x86_64-baseos-rpms
+    size: 2084959
+    checksum: sha256:ec14a172d9d50cb84956a4771b97693a6533d4ba5121287a8384fc121dd15b7e
+    name: glibc
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/glibc-common-2.34-290.el9_9.2.x86_64.rpm
+    repoid: ubi-9-for-x86_64-baseos-rpms
+    size: 321438
+    checksum: sha256:98e2a11467d4e461f70813b501d6a302cd75a8393f7e74c05b31fd6d760fdc54
+    name: glibc-common
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/glibc-langpack-en-2.34-290.el9_9.2.x86_64.rpm
+    repoid: ubi-9-for-x86_64-baseos-rpms
+    size: 684089
+    checksum: sha256:877f1ebfa74f442463b63a7fee417cc13e74385f597eaa01f8bafe45546b3ac1
+    name: glibc-langpack-en
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/glibc-minimal-langpack-2.34-290.el9_9.2.x86_64.rpm
+    repoid: ubi-9-for-x86_64-baseos-rpms
+    size: 30441
+    checksum: sha256:d326da350a3b63f2061ce9a1fc1c00b12842f1d0cc23f989ba08ae51772450dd
+    name: glibc-minimal-langpack
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/groff-base-1.22.4-10.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 1133828
@@ -2171,27 +2220,20 @@ arches:
     name: numactl-libs
     evr: 2.0.19-3.el9
     sourcerpm: numactl-2.0.19-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/o/openssh-9.9p1-16.el9_9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/o/openssh-9.9p1-17.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 444039
-    checksum: sha256:eb1da6468ea84a8c60216f0cabf6f5b6e8d11d52005a3b2d5a18c72853c94f7a
+    size: 444459
+    checksum: sha256:98565b666592c4787ff624816730752ae9b6e084e484ae8146128e73057cd16d
     name: openssh
-    evr: 9.9p1-16.el9_9
-    sourcerpm: openssh-9.9p1-16.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/o/openssh-clients-9.9p1-16.el9_9.x86_64.rpm
+    evr: 9.9p1-17.el9_9
+    sourcerpm: openssh-9.9p1-17.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/o/openssh-clients-9.9p1-17.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 801252
-    checksum: sha256:5614888be17b0926d52ba1b93e5d7b19fbfe30b7d8c9c6973021a034473c3c4b
+    size: 801569
+    checksum: sha256:121593fb4199a60b2b4d9753214973645cee723c04a5d5c8c0b6c8387cca7b7f
     name: openssh-clients
-    evr: 9.9p1-16.el9_9
-    sourcerpm: openssh-9.9p1-16.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/o/openssl-3.5.9-1.el9_9.x86_64.rpm
-    repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 1573955
-    checksum: sha256:963adf14327b5da8b831ac9ac31cecdf200c84ab18bdd009f2dd4f5ed70ff603
-    name: openssl
-    evr: 1:3.5.9-1.el9_9
-    sourcerpm: openssl-3.5.9-1.el9_9.src.rpm
+    evr: 9.9p1-17.el9_9
+    sourcerpm: openssh-9.9p1-17.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/p/pam-1.5.1-29.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 645188
@@ -2248,13 +2290,13 @@ arches:
     name: psmisc
     evr: 23.4-3.el9
     sourcerpm: psmisc-23.4-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/p/python3-3.9.25-16.el9_9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/p/python3-3.9.25-17.el9_9.1.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 31347
-    checksum: sha256:ef45bf98a25e181a7a5b0da10b8b43aced0abcd6329a017c604d3827a5d4c46d
+    size: 31765
+    checksum: sha256:0bd5ab9de666cd6c3d5e46d8c740964c9b70a40259ff321e260cbf766bca30bd
     name: python3
-    evr: 3.9.25-16.el9_9
-    sourcerpm: python3.9-3.9.25-16.el9_9.src.rpm
+    evr: 3.9.25-17.el9_9.1
+    sourcerpm: python3.9-3.9.25-17.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/p/python3-dnf-4.14.0-37.el9.noarch.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 487120
@@ -2290,13 +2332,13 @@ arches:
     name: python3-libdnf
     evr: 0.69.0-20.el9
     sourcerpm: libdnf-0.69.0-20.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/p/python3-libs-3.9.25-16.el9_9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/p/python3-libs-3.9.25-17.el9_9.1.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 8486537
-    checksum: sha256:e188dc5b47d14a71ac8a495560ddd5ca51a748cf357ccfa773e26ea5159a3117
+    size: 8486820
+    checksum: sha256:8460bdfbb06d2717a6a79bce0c00a12acb4fcff9fdedb8116b48acc5c9ee882f
     name: python3-libs
-    evr: 3.9.25-16.el9_9
-    sourcerpm: python3.9-3.9.25-16.el9_9.src.rpm
+    evr: 3.9.25-17.el9_9.1
+    sourcerpm: python3.9-3.9.25-17.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/p/python3-pip-wheel-21.3.1-2.el9_8.noarch.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 1198443
@@ -2304,13 +2346,6 @@ arches:
     name: python3-pip-wheel
     evr: 21.3.1-2.el9_8
     sourcerpm: python-pip-21.3.1-2.el9_8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/p/python3-rpm-4.16.1.3-43.el9_9.x86_64.rpm
-    repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 70866
-    checksum: sha256:e224f4653141f0fced6983d1b679a1ea2a441df9353bc69d7adf638cb6c66d69
-    name: python3-rpm
-    evr: 4.16.1.3-43.el9_9
-    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/p/python3-setuptools-wheel-53.0.0-15.el9.noarch.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 479203
@@ -2318,27 +2353,13 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/r/rpm-build-libs-4.16.1.3-43.el9_9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/r/rsync-3.2.7-4.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 95312
-    checksum: sha256:9f6308d5a758971a42ba9ab427e49c0170a1c48197c61f61679209480c5cbdd8
-    name: rpm-build-libs
-    evr: 4.16.1.3-43.el9_9
-    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/r/rpm-sign-libs-4.16.1.3-43.el9_9.x86_64.rpm
-    repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 25019
-    checksum: sha256:8e6e3e51f2fa16a4ed46e1875a62e3cc96c2700211748116061e0ac5c70d2f28
-    name: rpm-sign-libs
-    evr: 4.16.1.3-43.el9_9
-    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/r/rsync-3.2.7-1.el9_8.x86_64.rpm
-    repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 471331
-    checksum: sha256:c56921bb5c0304fc0e9b7bb8ea1b95cc66a789d2e8c0d1f1ec078433cac4c78f
+    size: 474460
+    checksum: sha256:8ebc873a8f6b35e700305e8b8ddfee032c69c5d88dd7b38db0de30fabfc62418
     name: rsync
-    evr: 3.2.7-1.el9_8
-    sourcerpm: rsync-3.2.7-1.el9_8.src.rpm
+    evr: 3.2.7-4.el9_9
+    sourcerpm: rsync-3.2.7-4.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/s/systemd-252-79.el9_9.1.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 4396903
@@ -2458,6 +2479,27 @@ arches:
     name: libarchive-devel
     evr: 3.5.3-11.el9_8
     sourcerpm: libarchive-3.5.3-11.el9_8.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/appstream/os/Packages/r/rpm-plugin-systemd-inhibit-4.16.1.3-43.el9_9.x86_64.rpm
+    repoid: rhel-9-for-x86_64-appstream-rpms
+    size: 20693
+    checksum: sha256:8ae53be072b1e1ff5f13460333f99087fedb80a0adf20a6b84e52d0b06bcbfe7
+    name: rpm-plugin-systemd-inhibit
+    evr: 4.16.1.3-43.el9_9
+    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/o/openssl-3.5.9-1.el9_9.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-rpms
+    size: 1573955
+    checksum: sha256:963adf14327b5da8b831ac9ac31cecdf200c84ab18bdd009f2dd4f5ed70ff603
+    name: openssl
+    evr: 1:3.5.9-1.el9_9
+    sourcerpm: openssl-3.5.9-1.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/p/python3-rpm-4.16.1.3-43.el9_9.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-rpms
+    size: 70866
+    checksum: sha256:e224f4653141f0fced6983d1b679a1ea2a441df9353bc69d7adf638cb6c66d69
+    name: python3-rpm
+    evr: 4.16.1.3-43.el9_9
+    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/r/rdma-core-61.0-3.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 79570
@@ -2465,5 +2507,19 @@ arches:
     name: rdma-core
     evr: 61.0-3.el9
     sourcerpm: rdma-core-61.0-3.el9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/r/rpm-build-libs-4.16.1.3-43.el9_9.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-rpms
+    size: 95312
+    checksum: sha256:9f6308d5a758971a42ba9ab427e49c0170a1c48197c61f61679209480c5cbdd8
+    name: rpm-build-libs
+    evr: 4.16.1.3-43.el9_9
+    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9.9/x86_64/baseos/os/Packages/r/rpm-sign-libs-4.16.1.3-43.el9_9.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-rpms
+    size: 25019
+    checksum: sha256:8e6e3e51f2fa16a4ed46e1875a62e3cc96c2700211748116061e0ac5c70d2f28
+    name: rpm-sign-libs
+    evr: 4.16.1.3-43.el9_9
+    sourcerpm: rpm-4.16.1.3-43.el9_9.src.rpm
   source: []
   module_metadata: []
