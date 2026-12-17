@@ -60,13 +60,13 @@ arches:
     name: infiniband-diags
     evr: 61.0-3.el9
     sourcerpm: rdma-core-61.0-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-741.35.1.el9_9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-741.36.1.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 2808493
-    checksum: sha256:6413a328795a0b62a88f9b9740d28b0020fd6fbc93472f803d9506f2c6725491
+    size: 2814309
+    checksum: sha256:0727e2db66ddd3dc33c62dcc899f7485be945a0e2522fd5cd1b83595f2dbfe82
     name: kernel-headers
-    evr: 5.14.0-741.35.1.el9_9
-    sourcerpm: kernel-5.14.0-741.35.1.el9_9.src.rpm
+    evr: 5.14.0-741.36.1.el9_9
+    sourcerpm: kernel-5.14.0-741.36.1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/l/libasan-11.5.0-17.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
     size: 411765
@@ -599,13 +599,13 @@ arches:
     name: cracklib-dicts
     evr: 2.9.6-28.el9
     sourcerpm: cracklib-2.9.6-28.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/d/dbus-1.12.20-10.el9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/d/dbus-1.12.20-10.el9_9.1.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 10209
-    checksum: sha256:0907ce36d57147a3e2910bd43ad86d89d1b14137ec4060d5c03c90fdf7143e0d
+    size: 10393
+    checksum: sha256:5d4f0ca26313448cbc7ea678c4d332b947ac1bc73650ae522feb843694f965bc
     name: dbus
-    evr: 1:1.12.20-10.el9
-    sourcerpm: dbus-1.12.20-10.el9.src.rpm
+    evr: 1:1.12.20-10.el9_9.1
+    sourcerpm: dbus-1.12.20-10.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/d/dbus-broker-28-10.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 174836
@@ -613,20 +613,20 @@ arches:
     name: dbus-broker
     evr: 28-10.el9_9
     sourcerpm: dbus-broker-28-10.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/d/dbus-common-1.12.20-10.el9.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/d/dbus-common-1.12.20-10.el9_9.1.noarch.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 20733
-    checksum: sha256:c6199e3eeb6b47fe19451386e9e79fdc86aa482e85171aa10eac5e4b4dfcffda
+    size: 20935
+    checksum: sha256:fecf9b9706f4083b98545a0419d2d7b10b8bddf3df64f9a652a5781cf353b0f8
     name: dbus-common
-    evr: 1:1.12.20-10.el9
-    sourcerpm: dbus-1.12.20-10.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/d/dbus-libs-1.12.20-10.el9.aarch64.rpm
+    evr: 1:1.12.20-10.el9_9.1
+    sourcerpm: dbus-1.12.20-10.el9_9.1.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/d/dbus-libs-1.12.20-10.el9_9.1.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 158539
-    checksum: sha256:3c2c8d84097fadde6c2ac36cdfc0fe2f4b2666ba64ead393d60b917c3bad8445
+    size: 158906
+    checksum: sha256:dd0cd4ca4e1c6bec8abe088f3a08d086feef483256d54a43d228ce48aca2a9ff
     name: dbus-libs
-    evr: 1:1.12.20-10.el9
-    sourcerpm: dbus-1.12.20-10.el9.src.rpm
+    evr: 1:1.12.20-10.el9_9.1
+    sourcerpm: dbus-1.12.20-10.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/d/dnf-4.14.0-37.el9.noarch.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 496577
@@ -669,13 +669,13 @@ arches:
     name: environment-modules
     evr: 5.3.0-3.el9_9
     sourcerpm: environment-modules-5.3.0-3.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/e/expat-2.5.0-9.el9_9.8.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/e/expat-2.5.0-9.el9_9.11.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 128203
-    checksum: sha256:ff89a9d273790ed3623a3bc45484d819665503023df1157eb1a3e2bb0f7c1897
+    size: 128797
+    checksum: sha256:b3eaf20e13fe2dbc0b50fa2905e47ae43b99f2b346703daea86f1a5e2dcb0071
     name: expat
-    evr: 2.5.0-9.el9_9.8
-    sourcerpm: expat-2.5.0-9.el9_9.8.src.rpm
+    evr: 2.5.0-9.el9_9.11
+    sourcerpm: expat-2.5.0-9.el9_9.11.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/gettext-0.21-8.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 1181385
@@ -1296,13 +1296,13 @@ arches:
     name: infiniband-diags
     evr: 61.0-3.el9
     sourcerpm: rdma-core-61.0-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.35.1.el9_9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.36.1.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 2847785
-    checksum: sha256:91f842c4e22b497c0cde433fb5057c07d369370df68a3c4d180abc082612a78c
+    size: 2853585
+    checksum: sha256:d7eab66e18112ea4054abf3b37471c9b68462714204363393bf00ef0ca9b9e96
     name: kernel-headers
-    evr: 5.14.0-741.35.1.el9_9
-    sourcerpm: kernel-5.14.0-741.35.1.el9_9.src.rpm
+    evr: 5.14.0-741.36.1.el9_9
+    sourcerpm: kernel-5.14.0-741.36.1.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/l/libmpc-1.2.1-4.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
     size: 66075
@@ -1828,13 +1828,13 @@ arches:
     name: cracklib-dicts
     evr: 2.9.6-28.el9
     sourcerpm: cracklib-2.9.6-28.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/d/dbus-1.12.20-10.el9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/d/dbus-1.12.20-10.el9_9.1.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 10257
-    checksum: sha256:584fa34628711bf582f75150da84435293db892f7a5d979606958a6b58bfec70
+    size: 10441
+    checksum: sha256:c560bd8e7f650f28c70d9871a71fa3f5713c89130f8f2d6c5ec41442681e97f0
     name: dbus
-    evr: 1:1.12.20-10.el9
-    sourcerpm: dbus-1.12.20-10.el9.src.rpm
+    evr: 1:1.12.20-10.el9_9.1
+    sourcerpm: dbus-1.12.20-10.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/d/dbus-broker-28-10.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 180990
@@ -1842,20 +1842,20 @@ arches:
     name: dbus-broker
     evr: 28-10.el9_9
     sourcerpm: dbus-broker-28-10.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/d/dbus-common-1.12.20-10.el9.noarch.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/d/dbus-common-1.12.20-10.el9_9.1.noarch.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 20733
-    checksum: sha256:c6199e3eeb6b47fe19451386e9e79fdc86aa482e85171aa10eac5e4b4dfcffda
+    size: 20935
+    checksum: sha256:fecf9b9706f4083b98545a0419d2d7b10b8bddf3df64f9a652a5781cf353b0f8
     name: dbus-common
-    evr: 1:1.12.20-10.el9
-    sourcerpm: dbus-1.12.20-10.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/d/dbus-libs-1.12.20-10.el9.x86_64.rpm
+    evr: 1:1.12.20-10.el9_9.1
+    sourcerpm: dbus-1.12.20-10.el9_9.1.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/d/dbus-libs-1.12.20-10.el9_9.1.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 160363
-    checksum: sha256:bc86429f95b3fd342739b10fd75b51a821695dccd09df7c3cddb36fd0cc2106f
+    size: 161371
+    checksum: sha256:78f3be0e927aa003b4571aab6d90663a2222bf42155e1ad226b24b40b179d34f
     name: dbus-libs
-    evr: 1:1.12.20-10.el9
-    sourcerpm: dbus-1.12.20-10.el9.src.rpm
+    evr: 1:1.12.20-10.el9_9.1
+    sourcerpm: dbus-1.12.20-10.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/d/dnf-4.14.0-37.el9.noarch.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 496577
@@ -1898,13 +1898,13 @@ arches:
     name: environment-modules
     evr: 5.3.0-3.el9_9
     sourcerpm: environment-modules-5.3.0-3.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/e/expat-2.5.0-9.el9_9.8.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/e/expat-2.5.0-9.el9_9.11.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 132507
-    checksum: sha256:86b667aa4d1254fe4fbc0dd2febadba3e020f40e5c460d3245c606397eedcbfe
+    size: 133111
+    checksum: sha256:e3e3460ef658d0d867275ffd2a1a7d1f886bb8d92ce769a0f755410d0628f800
     name: expat
-    evr: 2.5.0-9.el9_9.8
-    sourcerpm: expat-2.5.0-9.el9_9.8.src.rpm
+    evr: 2.5.0-9.el9_9.11
+    sourcerpm: expat-2.5.0-9.el9_9.11.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/gettext-0.21-8.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 1193150
