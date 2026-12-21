@@ -319,13 +319,6 @@ arches:
     name: libedit
     evr: 3.1-23.20170329cvs.el8
     sourcerpm: libedit-3.1-23.20170329cvs.el8.src.rpm
-  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/baseos/os/Packages/l/libgcc-8.5.0-10.4.el8_6.1.x86_64.rpm
-    repoid: rhel-8-for-x86_64-baseos-aus-rpms
-    size: 81580
-    checksum: sha256:c67a407accf002de7f622dd9dc191feccc566407f7bbcdb6eb272eb4a7f78129
-    name: libgcc
-    evr: 8.5.0-10.4.el8_6.1
-    sourcerpm: gcc-8.5.0-10.4.el8_6.1.src.rpm
   - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/baseos/os/Packages/l/libgomp-8.5.0-10.4.el8_6.1.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-aus-rpms
     size: 211072
