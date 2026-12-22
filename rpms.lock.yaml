@@ -1019,13 +1019,13 @@ arches:
     name: glibc-locale-source
     evr: 2.34-168.el9_6.25
     sourcerpm: glibc-2.34-168.el9_6.25.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-570.162.1.el9_6.aarch64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-570.166.1.el9_6.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
-    size: 2930105
-    checksum: sha256:1f235f530ee8270f2ee041f073f5ab23d69916db87922a6280c18077fb8b7fa0
+    size: 2815593
+    checksum: sha256:74bbf07f1925718708a2b89d57ff60da8d99993da916c1c4b1b022fccd76f2ad
     name: kernel-headers
-    evr: 5.14.0-570.162.1.el9_6
-    sourcerpm: kernel-5.14.0-570.162.1.el9_6.src.rpm
+    evr: 5.14.0-570.166.1.el9_6
+    sourcerpm: kernel-5.14.0-570.166.1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/l/libarchive-devel-3.5.3-7.el9_6.2.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
     size: 133165
@@ -1124,20 +1124,20 @@ arches:
     name: libgomp
     evr: 11.5.0-6.el9_6.1
     sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/o/openssh-8.7p1-45.el9_6.5.aarch64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/o/openssh-8.7p1-45.el9_6.6.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-eus-rpms
-    size: 457540
-    checksum: sha256:765f8cffdf7ec307afa4e849edcab6763c17e9ce08331bada94eb83251ebb8d8
+    size: 457888
+    checksum: sha256:48cdbd5c125e28c41beeaf269f250832ff9838fb15d1f8d434227a31c3a94e6a
     name: openssh
-    evr: 8.7p1-45.el9_6.5
-    sourcerpm: openssh-8.7p1-45.el9_6.5.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/o/openssh-clients-8.7p1-45.el9_6.5.aarch64.rpm
+    evr: 8.7p1-45.el9_6.6
+    sourcerpm: openssh-8.7p1-45.el9_6.6.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/o/openssh-clients-8.7p1-45.el9_6.6.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-eus-rpms
-    size: 700200
-    checksum: sha256:e9c9db920c919e243f8db94950147979da861765cae00532f22c00708b0f3467
+    size: 698296
+    checksum: sha256:23571a2a0c106775eb4632a1dd4908dd914724102ff681a6b37de320338cd3d4
     name: openssh-clients
-    evr: 8.7p1-45.el9_6.5
-    sourcerpm: openssh-8.7p1-45.el9_6.5.src.rpm
+    evr: 8.7p1-45.el9_6.6
+    sourcerpm: openssh-8.7p1-45.el9_6.6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/o/openssl-3.2.2-7.el9_6.4.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-eus-rpms
     size: 1384704
@@ -2283,13 +2283,13 @@ arches:
     name: glibc-locale-source
     evr: 2.34-168.el9_6.25
     sourcerpm: glibc-2.34-168.el9_6.25.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-570.162.1.el9_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-570.166.1.el9_6.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
-    size: 2969089
-    checksum: sha256:f2d1e1c6fcfb450672ef9bbfb6a72be4b786174e348147595aa7dcf2dd5af84a
+    size: 2854585
+    checksum: sha256:7179c90010f51cf44790cc1a6815e72ad5e2a0edaec51f0de5f0ef24258b69b1
     name: kernel-headers
-    evr: 5.14.0-570.162.1.el9_6
-    sourcerpm: kernel-5.14.0-570.162.1.el9_6.src.rpm
+    evr: 5.14.0-570.166.1.el9_6
+    sourcerpm: kernel-5.14.0-570.166.1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/l/libarchive-devel-3.5.3-7.el9_6.2.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
     size: 133204
@@ -2367,20 +2367,20 @@ arches:
     name: libgomp
     evr: 11.5.0-6.el9_6.1
     sourcerpm: gcc-11.5.0-6.el9_6.1.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/o/openssh-8.7p1-45.el9_6.5.x86_64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/o/openssh-8.7p1-45.el9_6.6.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-eus-rpms
-    size: 468585
-    checksum: sha256:a4917f8f5a5e2f649a1f78536a6551a50bfbba7080243db20cc7475809f13de6
+    size: 469343
+    checksum: sha256:ea50638c5fb0cd46114ed9a6b5a84a7b135d5a9b10bdeceb7d651b2e1e0be16d
     name: openssh
-    evr: 8.7p1-45.el9_6.5
-    sourcerpm: openssh-8.7p1-45.el9_6.5.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/o/openssh-clients-8.7p1-45.el9_6.5.x86_64.rpm
+    evr: 8.7p1-45.el9_6.6
+    sourcerpm: openssh-8.7p1-45.el9_6.6.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/o/openssh-clients-8.7p1-45.el9_6.6.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-eus-rpms
-    size: 731042
-    checksum: sha256:813dba16a7d2a6efcdfcd0e7fcd81fec05d1603d942b03950db05225967d985c
+    size: 732090
+    checksum: sha256:31f0a003e30cfdb5f31e6097d11d4944a4976c273579ee3a6291cde04018ddc4
     name: openssh-clients
-    evr: 8.7p1-45.el9_6.5
-    sourcerpm: openssh-8.7p1-45.el9_6.5.src.rpm
+    evr: 8.7p1-45.el9_6.6
+    sourcerpm: openssh-8.7p1-45.el9_6.6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/o/openssl-3.2.2-7.el9_6.4.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-eus-rpms
     size: 1407118
