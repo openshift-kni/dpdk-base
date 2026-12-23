@@ -277,13 +277,13 @@ arches:
     name: iproute
     evr: 5.15.0-4.el8_6.1
     sourcerpm: iproute-5.15.0-4.el8_6.1.src.rpm
-  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/baseos/os/Packages/k/kernel-headers-4.18.0-372.235.1.el8_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/baseos/os/Packages/k/kernel-headers-4.18.0-372.236.1.el8_6.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-aus-rpms
-    size: 10103028
-    checksum: sha256:e904c818c26d8aa11b66ed3a89cb53b4f67f81c7cb30f830e071d9c054d914d6
+    size: 10103508
+    checksum: sha256:ebefe464b857086898e66dfec0a3f9e18c73990775ace73746c9790f37067ee8
     name: kernel-headers
-    evr: 4.18.0-372.235.1.el8_6
-    sourcerpm: kernel-4.18.0-372.235.1.el8_6.src.rpm
+    evr: 4.18.0-372.236.1.el8_6
+    sourcerpm: kernel-4.18.0-372.236.1.el8_6.src.rpm
   - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/baseos/os/Packages/k/kmod-25-19.el8.x86_64.rpm
     repoid: rhel-8-for-x86_64-baseos-aus-rpms
     size: 129212
@@ -762,7 +762,7 @@ arches:
     sourcerpm: xz-5.2.4-4.el8_6.src.rpm
   source: []
   module_metadata:
-  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/appstream/os/repodata/acbc41f4b26da91422f7ab2afdb3c34df3d863437b586f07b6467c01284bd2d9-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/aus/rhel8/8.6/x86_64/appstream/os/repodata/90a45bcc45db168ad12bf27dd255944102227cb0b14d0fad277f0b007ba04c27-modules.yaml.gz
     repoid: rhel-8-for-x86_64-appstream-aus-rpms
     size: 598548
-    checksum: sha256:acbc41f4b26da91422f7ab2afdb3c34df3d863437b586f07b6467c01284bd2d9
+    checksum: sha256:90a45bcc45db168ad12bf27dd255944102227cb0b14d0fad277f0b007ba04c27
