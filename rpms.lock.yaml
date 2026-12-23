@@ -536,13 +536,6 @@ arches:
     name: cracklib-dicts
     evr: 2.9.6-27.el9
     sourcerpm: cracklib-2.9.6-27.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.6/aarch64/baseos/os/Packages/d/dbus-1.12.20-8.el9.aarch64.rpm
-    repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 8025
-    checksum: sha256:5178f638660d1699fb06caeeac91f41c07da59b500e94adf2653df892f2cbdf8
-    name: dbus
-    evr: 1:1.12.20-8.el9
-    sourcerpm: dbus-1.12.20-8.el9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.6/aarch64/baseos/os/Packages/d/dbus-broker-28-7.el9.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
     size: 173303
@@ -550,20 +543,6 @@ arches:
     name: dbus-broker
     evr: 28-7.el9
     sourcerpm: dbus-broker-28-7.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.6/aarch64/baseos/os/Packages/d/dbus-common-1.12.20-8.el9.noarch.rpm
-    repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 18551
-    checksum: sha256:298f1cada3cbcef6713098b9925694a0e30e8566f7a5bdbd72384520cf6c8360
-    name: dbus-common
-    evr: 1:1.12.20-8.el9
-    sourcerpm: dbus-1.12.20-8.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.6/aarch64/baseos/os/Packages/d/dbus-libs-1.12.20-8.el9.aarch64.rpm
-    repoid: rhel-9-for-aarch64-baseos-rpms
-    size: 154779
-    checksum: sha256:d169ddf3a47520e5f73d4edb64e845910aa9ab48e0d0206e4a92a9f882f21882
-    name: dbus-libs
-    evr: 1:1.12.20-8.el9
-    sourcerpm: dbus-1.12.20-8.el9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.6/aarch64/baseos/os/Packages/d/dnf-4.14.0-25.el9.noarch.rpm
     repoid: rhel-9-for-aarch64-baseos-rpms
     size: 494210
@@ -1019,13 +998,13 @@ arches:
     name: glibc-locale-source
     evr: 2.34-168.el9_6.25
     sourcerpm: glibc-2.34-168.el9_6.25.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-570.166.1.el9_6.aarch64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/k/kernel-headers-5.14.0-570.169.1.el9_6.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
-    size: 2815593
-    checksum: sha256:74bbf07f1925718708a2b89d57ff60da8d99993da916c1c4b1b022fccd76f2ad
+    size: 2723189
+    checksum: sha256:29859983d75974c05f2c77f90e40c5ffea7251c69b0f58f190819864b5d602a4
     name: kernel-headers
-    evr: 5.14.0-570.166.1.el9_6
-    sourcerpm: kernel-5.14.0-570.166.1.el9_6.src.rpm
+    evr: 5.14.0-570.169.1.el9_6
+    sourcerpm: kernel-5.14.0-570.169.1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/appstream/os/Packages/l/libarchive-devel-3.5.3-7.el9_6.2.aarch64.rpm
     repoid: rhel-9-for-aarch64-appstream-eus-rpms
     size: 133165
@@ -1082,6 +1061,27 @@ arches:
     name: binutils-gold
     evr: 2.35.2-63.el9_6.1
     sourcerpm: binutils-2.35.2-63.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/d/dbus-1.12.20-8.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-eus-rpms
+    size: 2949
+    checksum: sha256:e3aa818109633e082c8dddc752530a295ecf6347825883b6e142c5480e1414fa
+    name: dbus
+    evr: 1:1.12.20-8.el9_6.1
+    sourcerpm: dbus-1.12.20-8.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/d/dbus-common-1.12.20-8.el9_6.1.noarch.rpm
+    repoid: rhel-9-for-aarch64-baseos-eus-rpms
+    size: 13512
+    checksum: sha256:fb87071bafeaf82df61c0057f7f008771977c9a1c43bab8bd43ab64d677761f9
+    name: dbus-common
+    evr: 1:1.12.20-8.el9_6.1
+    sourcerpm: dbus-1.12.20-8.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/d/dbus-libs-1.12.20-8.el9_6.1.aarch64.rpm
+    repoid: rhel-9-for-aarch64-baseos-eus-rpms
+    size: 152167
+    checksum: sha256:ab13d40f01a7fce2ea89f37cd06537d494d7e45d29f929619393da82e7af0e9c
+    name: dbus-libs
+    evr: 1:1.12.20-8.el9_6.1
+    sourcerpm: dbus-1.12.20-8.el9_6.1.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/aarch64/baseos/os/Packages/e/expat-2.5.0-5.el9_6.1.aarch64.rpm
     repoid: rhel-9-for-aarch64-baseos-eus-rpms
     size: 114276
@@ -1793,13 +1793,6 @@ arches:
     name: cracklib-dicts
     evr: 2.9.6-27.el9
     sourcerpm: cracklib-2.9.6-27.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.6/x86_64/baseos/os/Packages/d/dbus-1.12.20-8.el9.x86_64.rpm
-    repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 8073
-    checksum: sha256:96b1daa4de0a635ab760a8431fb005022bb7cb48d2d1d3ec9a8adb1798c0e10e
-    name: dbus
-    evr: 1:1.12.20-8.el9
-    sourcerpm: dbus-1.12.20-8.el9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.6/x86_64/baseos/os/Packages/d/dbus-broker-28-7.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 179634
@@ -1807,20 +1800,6 @@ arches:
     name: dbus-broker
     evr: 28-7.el9
     sourcerpm: dbus-broker-28-7.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.6/x86_64/baseos/os/Packages/d/dbus-common-1.12.20-8.el9.noarch.rpm
-    repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 18551
-    checksum: sha256:298f1cada3cbcef6713098b9925694a0e30e8566f7a5bdbd72384520cf6c8360
-    name: dbus-common
-    evr: 1:1.12.20-8.el9
-    sourcerpm: dbus-1.12.20-8.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9.6/x86_64/baseos/os/Packages/d/dbus-libs-1.12.20-8.el9.x86_64.rpm
-    repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 157201
-    checksum: sha256:10e1bc01835d6b2185782f7202abb494af81158ec35755ddf3eb98c022f07e08
-    name: dbus-libs
-    evr: 1:1.12.20-8.el9
-    sourcerpm: dbus-1.12.20-8.el9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9.6/x86_64/baseos/os/Packages/d/dnf-4.14.0-25.el9.noarch.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 494210
@@ -2283,13 +2262,13 @@ arches:
     name: glibc-locale-source
     evr: 2.34-168.el9_6.25
     sourcerpm: glibc-2.34-168.el9_6.25.src.rpm
-  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-570.166.1.el9_6.x86_64.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-570.169.1.el9_6.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
-    size: 2854585
-    checksum: sha256:7179c90010f51cf44790cc1a6815e72ad5e2a0edaec51f0de5f0ef24258b69b1
+    size: 2762145
+    checksum: sha256:623972e309b17fbd15ab25439180f818b8e290abec9b240f68a44e1f635ce032
     name: kernel-headers
-    evr: 5.14.0-570.166.1.el9_6
-    sourcerpm: kernel-5.14.0-570.166.1.el9_6.src.rpm
+    evr: 5.14.0-570.169.1.el9_6
+    sourcerpm: kernel-5.14.0-570.169.1.el9_6.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/appstream/os/Packages/l/libarchive-devel-3.5.3-7.el9_6.2.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-eus-rpms
     size: 133204
@@ -2332,6 +2311,27 @@ arches:
     name: binutils-gold
     evr: 2.35.2-63.el9_6.1
     sourcerpm: binutils-2.35.2-63.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/d/dbus-1.12.20-8.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-eus-rpms
+    size: 3001
+    checksum: sha256:7de3fcdd1819b3edf651d8cd03584bad48f23c3236399f88037e7f979966cbd8
+    name: dbus
+    evr: 1:1.12.20-8.el9_6.1
+    sourcerpm: dbus-1.12.20-8.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/d/dbus-common-1.12.20-8.el9_6.1.noarch.rpm
+    repoid: rhel-9-for-x86_64-baseos-eus-rpms
+    size: 13512
+    checksum: sha256:fb87071bafeaf82df61c0057f7f008771977c9a1c43bab8bd43ab64d677761f9
+    name: dbus-common
+    evr: 1:1.12.20-8.el9_6.1
+    sourcerpm: dbus-1.12.20-8.el9_6.1.src.rpm
+  - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/d/dbus-libs-1.12.20-8.el9_6.1.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-eus-rpms
+    size: 153995
+    checksum: sha256:7c71142c063adb2992557ff77e8b1ec3902c4763f09835fe379e8737d9897e66
+    name: dbus-libs
+    evr: 1:1.12.20-8.el9_6.1
+    sourcerpm: dbus-1.12.20-8.el9_6.1.src.rpm
   - url: https://cdn.redhat.com/content/eus/rhel9/9.6/x86_64/baseos/os/Packages/e/expat-2.5.0-5.el9_6.1.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-eus-rpms
     size: 120247
