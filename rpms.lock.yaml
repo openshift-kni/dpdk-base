@@ -711,6 +711,34 @@ arches:
     name: gettext-libs
     evr: 0.21-8.el9
     sourcerpm: gettext-0.21-8.el9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/glibc-2.34-290.el9_9.3.aarch64.rpm
+    repoid: ubi-9-for-aarch64-baseos-rpms
+    size: 1814508
+    checksum: sha256:445612591512193e249926fb708ec3bf2722a7336cb7c72ee965377fdb9c422d
+    name: glibc
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/glibc-common-2.34-290.el9_9.3.aarch64.rpm
+    repoid: ubi-9-for-aarch64-baseos-rpms
+    size: 311948
+    checksum: sha256:d6a01b71f6a6f083ccdfb1f9a113f3be497906f903d92feda68f25c368a72aca
+    name: glibc-common
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/glibc-langpack-en-2.34-290.el9_9.3.aarch64.rpm
+    repoid: ubi-9-for-aarch64-baseos-rpms
+    size: 683662
+    checksum: sha256:8dc218597f278e4fa280083d2661934bdbbb7f4104a32c86f048234c91b76630
+    name: glibc-langpack-en
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/glibc-minimal-langpack-2.34-290.el9_9.3.aarch64.rpm
+    repoid: ubi-9-for-aarch64-baseos-rpms
+    size: 30197
+    checksum: sha256:5d311730027eb99f0d7bb1dd3b3f85ec5edccd74d636a95ec382170bbf6ab6c3
+    name: glibc-minimal-langpack
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/g/groff-base-1.22.4-10.el9.aarch64.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 1088949
@@ -1947,6 +1975,34 @@ arches:
     name: gettext-libs
     evr: 0.21-8.el9
     sourcerpm: gettext-0.21-8.el9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/glibc-2.34-290.el9_9.3.x86_64.rpm
+    repoid: ubi-9-for-x86_64-baseos-rpms
+    size: 2084733
+    checksum: sha256:7a1fdc14257771728a76d39068126edf61b6a90629a773ec9c70797f78bc49fe
+    name: glibc
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/glibc-common-2.34-290.el9_9.3.x86_64.rpm
+    repoid: ubi-9-for-x86_64-baseos-rpms
+    size: 321266
+    checksum: sha256:f1c3fedce009101d9dd0d6bb089f97ed265033f442ce9df4abc91b14fe265f2a
+    name: glibc-common
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/glibc-langpack-en-2.34-290.el9_9.3.x86_64.rpm
+    repoid: ubi-9-for-x86_64-baseos-rpms
+    size: 683601
+    checksum: sha256:6d3d43b0aba553ed8979cb1191f52d756d6369cd0cdcd7f117215bad3756fe92
+    name: glibc-langpack-en
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/glibc-minimal-langpack-2.34-290.el9_9.3.x86_64.rpm
+    repoid: ubi-9-for-x86_64-baseos-rpms
+    size: 30237
+    checksum: sha256:d5868dab8faf878b6596e7354510c220f9f6cb79b79ff795834d3ce0e1cbfc64
+    name: glibc-minimal-langpack
+    evr: 2.34-290.el9_9.3
+    sourcerpm: glibc-2.34-290.el9_9.3.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/g/groff-base-1.22.4-10.el9.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 1133828
